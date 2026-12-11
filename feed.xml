@@ -7,7 +7,16 @@
     <language>en-us</language>
     <atom:link href="https://mdsynapse.org/feed.xml" rel="self" type="application/rss+xml"/>
     <image><url>https://mdsynapse.org/apple-touch-icon.png</url><title>MDSynapse.org</title><link>https://mdsynapse.org/</link></image>
-    <lastBuildDate>Sun, 15 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Beyond the Agentic Hype: Why Deterministic Workflows Still Win in Clinical AI</title>
+      <link>https://mdsynapse.org/blogposts/beyond-the-agentic-hype-why-deterministic-workflows-still-win-in-clinical-ai</link>
+      <guid isPermaLink="true">https://mdsynapse.org/blogposts/beyond-the-agentic-hype-why-deterministic-workflows-still-win-in-clinical-ai</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+      <dc:creator>Bradley J. Erickson</dc:creator>
+      <category>AI</category>
+      <description>Much of the current discourse in healthcare artificial intelligence frames system architecture as a choice to deploy autonomous agents or fall behind. Vendors r</description>
+    </item>
     <item>
       <title>The Best Documentation Request Is the One Nobody Has to Make</title>
       <link>https://mdsynapse.org/blogposts/the-best-documentation-request-is-the-one-nobody-has-to-make</link>
@@ -18,7 +27,7 @@
       <description>A recent study looked at what clinicians actually ask a hospital AI assistant to do. The answer was not what most AI benchmarks measure. Across 127,833 conversa</description>
     </item>
     <item>
-      <title>Any Language Model Can Be a Decision Model (Update)</title>
+      <title>Any Language Model Can Be a Decision Model</title>
       <link>https://mdsynapse.org/blogposts/any-language-model-can-be-a-decision-model-update</link>
       <guid isPermaLink="true">https://mdsynapse.org/blogposts/any-language-model-can-be-a-decision-model-update</guid>
       <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
