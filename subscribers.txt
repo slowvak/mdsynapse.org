@@ -3,4 +3,5 @@
 # Source of truth is the Netlify `newsletter` form.
 aamanibudhota@gmail.com
 bradley.erickson@flowsigma.com
+jovan@better.care
 matt.hayesciip@gmail.com
